@@ -1,0 +1,8 @@
+torch
+transformers
+streamlit
+plotly
+finnhub-python
+pandas
+numpy
+python-dotenv
